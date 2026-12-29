@@ -15,7 +15,7 @@ def client():
     L.execute(rd(T / "mock.lua"))
     return L
 def load(L, addon, sv=None):
-    d = T.parent / addon
+    d = T.parent
     if sv: L.execute(rd(sv))
     ns = L.table()
     run = L.eval("function(s, n, a, t) local f, e = loadstring(s, n); if not f then error(e, 0) end; setfenv(f, ENV); return f(a, t) end")
