@@ -1,8 +1,8 @@
 ## Interface: 16001
-## Title:  TradeReporter
+## Title: TradeReporter
 ## Author: Madamsmall
 ## Notes: Reports to the chat window when player gives or receives items or money in trade window.
-## Version: 1.0.0
+## Version: 1.1.0
 ## X-Category: Trade
 
 Core.lua
